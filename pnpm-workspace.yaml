@@ -1,7 +1,12 @@
-onlyBuiltDependencies:
-  - "@playwright/browser-chromium"
-  - esbuild
-  - sharp
-  - workerd
+allowBuilds:
+  "@playwright/browser-chromium": true
+  es5-ext: false
+  esbuild: true
+  sharp: true
+  vue-demi: false
+  workerd: true
 
 minimumReleaseAge: 10080 # 7 days
+
+publicHoistPattern:
+  - tailwindcss

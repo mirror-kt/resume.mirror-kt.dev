@@ -42,10 +42,12 @@
     "vite": "8.3.8",
     "wrangler": "4.166.0"
   },
-  "packageManager": "pnpm@10.34.9",
-  "pnpm": {
-    "executionEnv": {
-      "nodeVersion": "26.13.1"
+  "packageManager": "pnpm@12.31.0",
+  "devEngines": {
+    "runtime": {
+      "name": "node",
+      "version": "26.13.1",
+      "onFail": "download"
     }
   }
 }
