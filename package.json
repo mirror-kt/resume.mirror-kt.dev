@@ -12,6 +12,7 @@
     "lint": "biome lint . && textlint ./src",
     "lint:fix": "biome lint --write . && textlint --fix ./src",
     "export:pdf": "tsx scripts/export-to-pdf.ts",
+    "deploy": "wrangler deploy",
     "deploy:preview": "wrangler versions upload"
   },
   "dependencies": {
