@@ -43,9 +43,11 @@
     "wrangler": "4.166.0"
   },
   "packageManager": "pnpm@12.31.0",
-  "pnpm": {
-    "executionEnv": {
-      "nodeVersion": "26.13.1"
+  "devEngines": {
+    "runtime": {
+      "name": "node",
+      "version": "26.13.1",
+      "onFail": "download"
     }
   }
 }
